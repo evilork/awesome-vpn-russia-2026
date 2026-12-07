@@ -28,6 +28,8 @@ Services that accept ruble payments and have working infrastructure for Russian 
 
 - **[ProxysVPN](https://proxysvpn.com)** *(the maintainer's own service, see the disclosure above)* — VLESS Reality on all locations, plus Hysteria2 on one location and an XHTTP entry on another; works with the Happ and INCY clients. Rouble payments (cards, SBP, crypto), 100 ₽ per device per month, minimum top-up 10 ₽. Telegram bot: [@proxysvpn_bot](https://t.me/proxysvpn_bot).
 
+- **[MyArtVPN](https://myartvpn.online/en/)** — VLESS Reality, XHTTP and Hysteria2 across Europe plus a Moscow server for Russian services abroad; 1-tap setup for INCY, Happ, Hiddify and Karing. Accepts Russian cards, SBP, Telegram Stars and USDT/TON (from 100 ₽/mo, 7-day free trial without card). Telegram bot: [@myartvpn_bot](https://t.me/myartvpn_bot?start=src_en_gh_evilork).
+
 - **[VPN Generator](https://vpngen.org)** — Free distributed VPN generator. Hands keys to small groups (~50 people). Donation-based.
 
 - **[Cloak](https://github.com/cbeuw/Cloak)** — Pluggable transport that disguises proxy traffic as legitimate HTTPS. Often used in combination with Shadowsocks.
